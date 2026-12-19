@@ -34,9 +34,9 @@
   // ----- Render featured -----
   const featuredEl = document.getElementById("featured");
   featuredEl.innerHTML = featured.map((p) => `
-    <article class="feature" id="${p.id}">
+    <article class="feature${p.demo === "none" ? " no-demo" : ""}" id="${p.id}">
       <div class="info">
-        <h3>${p.name}${p.badge ? ` <span class="award">${tx(p.badge)}</span>` : ""}</h3>
+        <h3>${tx(p.name)}${p.badge ? ` <span class="award">${tx(p.badge)}</span>` : ""}</h3>
         <p class="tagline">${tx(p.tagline)}</p>
         <p class="desc">${tx(p.desc)}</p>
         ${p.highlights ? `<ul class="highlights">${tx(p.highlights).map((h) => `<li>${h}</li>`).join("")}</ul>` : ""}
@@ -46,18 +46,19 @@
           ${p.demoUrl
             ? `<a href="${p.demoUrl}" target="_blank" rel="noopener">${T("Ver en vivo ↗", "Live demo ↗")}</a>`
             : `<span style="color:var(--dim)">${tx(p.noDemo) || T("Sin demo web", "No web demo")}</span>`}
+          ${(p.extraLinks || []).map((l) => `<a href="${l.url}" target="_blank" rel="noopener">${tx(l.label)} ↗</a>`).join("")}
           ${p.promo ? `<a href="${pre}${p.promo}" target="_blank" rel="noopener">${T("Ver el promo ↗", "Watch the promo ↗")}</a>` : ""}
           ${p.repo ? `<a href="${p.repo}" target="_blank" rel="noopener">${T("Código", "Source")}</a>` : `<span style="color:var(--dim)">${T("Código privado", "Private repo")}</span>`}
         </div>
         ${p.shot ? shotHtml(p) : ""}
       </div>
-      <div class="demo" data-demo="${p.demo || "text"}" data-accent="${p.accent}">
+      ${p.demo === "none" ? "" : `<div class="demo" data-demo="${p.demo || "text"}" data-accent="${p.accent}">
         <div class="demo-bar">
           <span class="dot"></span><span class="dot"></span><span class="dot"></span>
           <span class="title">${p.id} · demo</span>
         </div>
         <div class="demo-body"></div>
-      </div>
+      </div>`}
     </article>
   `).join("");
 
@@ -80,7 +81,7 @@
   // ----- Render smaller grid -----
   document.getElementById("grid").innerHTML = small.map((p) => `
     <div class="card">
-      <h4>${p.name}${p.badge ? ` <span class="award">${tx(p.badge)}</span>` : ""}</h4>
+      <h4>${tx(p.name)}${p.badge ? ` <span class="award">${tx(p.badge)}</span>` : ""}</h4>
       <p>${tx(p.tagline)}</p>
       <div class="meta">${p.stack.map((s) => `<span class="chip">${s}</span>`).join("")}</div>
       <div class="actions">

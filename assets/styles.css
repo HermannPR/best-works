@@ -143,6 +143,8 @@ main { max-width: 1080px; margin: 0 auto; padding: 24px; }
 }
 
 .feature:first-of-type { border-top: none; }
+.feature.no-demo { grid-template-columns: 1fr; }
+.feature.no-demo .info { max-width: 760px; }
 
 .feature .info { min-width: 0; }
 
