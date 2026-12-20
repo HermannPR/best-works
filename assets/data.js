@@ -18,12 +18,12 @@ window.PROJECTS = [
       en: "A heavy-compute gallery in the browser: twelve GPU simulations and a music visualizer with 1,817 presets.",
     },
     desc: {
-      es: "Doce salas, cada una una simulación en vivo en WebGPU con su propia música generativa: galaxias que chocan (N-cuerpos), atractores caóticos con millones de puntos, reacción-difusión de Gray-Scott, tinta con Navier–Stokes, un túnel de viento Lattice Boltzmann comparado en vivo con una PINN, el Mandelbulb y un trazador de caminos. Al abrir mide la GPU y elige la calidad de cada sala; si no hay WebGPU, usa WebGL2. En noviembre la sala Señal se volvió un visualizador de música con cinco motores y 1,817 presets, 1,739 de ellos de MilkDrop. Antes de que suene tu canción, la analiza completa: pulsos, compases, subidas, drops y tonalidad. Separa voz, batería y bajo en tu equipo con HTDemucs en WebGPU. En vivo escucha el cuarto por micrófono, saca el BPM con su fase y cambia de escena cuando cambia la música. Tiene modo rave para proyector, grabación por tramos de horas, entrada MIDI y salida a TouchDesigner. Graba video MP4 en 9:16, 16:9 o 1:1. Código abierto (MIT) y sin compilación: WGSL y Web Audio escritos a mano.",
-      en: "Twelve rooms, each a live WebGPU simulation with its own generative soundtrack: colliding galaxies (N-body), chaotic attractors with millions of points, Gray-Scott reaction–diffusion, Navier–Stokes ink, a Lattice Boltzmann wind tunnel compared live against a PINN, the Mandelbulb and a path tracer. On load it benchmarks the GPU and picks a quality per room; without WebGPU it falls back to WebGL2. In November the Señal room became a music visualizer with five engines and 1,817 presets, 1,739 of them from MilkDrop. Before your song plays, it analyses the whole track: beats, bars, build-ups, drops and key. It splits vocals, drums and bass on your own machine with HTDemucs on WebGPU. Live, it listens to the room through the mic, finds the BPM and its phase, and changes scene when the music changes. It has a rave mode for projectors, hours-long recording in segments, MIDI input and output to TouchDesigner. It records MP4 video in 9:16, 16:9 or 1:1. Open source (MIT) with no build step: hand-written WGSL and Web Audio.",
+      es: "Doce salas, cada una una simulación en vivo en WebGPU con su propia música generativa: galaxias que chocan (N-cuerpos), atractores caóticos con millones de puntos, reacción-difusión de Gray-Scott, tinta con Navier–Stokes, un túnel de viento Lattice Boltzmann comparado en vivo con una PINN, el Mandelbulb y un trazador de caminos. Al abrir mide la GPU y elige la calidad de cada sala; si no hay WebGPU, abre una versión WebGL2 de 7 salas. En noviembre la sala Señal se volvió un visualizador de música con cinco motores y 1,817 presets, 1,739 de ellos de MilkDrop. Antes de que suene tu canción, la analiza completa: pulsos, compases, subidas, drops y tonalidad. Separa voz, batería y bajo en tu equipo con HTDemucs en WebGPU. En vivo escucha el cuarto por micrófono, saca el BPM con su fase y cambia de escena cuando cambia la música. Tiene modo rave para proyector, grabación por tramos de horas, entrada MIDI y salida a TouchDesigner. Graba video MP4 en 9:16, 16:9 o 1:1. Código abierto (MIT) y sin compilación: WGSL y Web Audio escritos a mano.",
+      en: "Twelve rooms, each a live WebGPU simulation with its own generative soundtrack: colliding galaxies (N-body), chaotic attractors with millions of points, Gray-Scott reaction–diffusion, Navier–Stokes ink, a Lattice Boltzmann wind tunnel compared live against a PINN, the Mandelbulb and a path tracer. On load it benchmarks the GPU and picks a quality per room; without WebGPU it opens a 7-room WebGL2 version. In November the Señal room became a music visualizer with five engines and 1,817 presets, 1,739 of them from MilkDrop. Before your song plays, it analyses the whole track: beats, bars, build-ups, drops and key. It splits vocals, drums and bass on your own machine with HTDemucs on WebGPU. Live, it listens to the room through the mic, finds the BPM and its phase, and changes scene when the music changes. It has a rave mode for projectors, hours-long recording in segments, MIDI input and output to TouchDesigner. It records MP4 video in 9:16, 16:9 or 1:1. Open source (MIT) with no build step: hand-written WGSL and Web Audio.",
     },
     highlights: {
-      es: ["Señal: 1,817 presets en 5 motores, con buscador y fundidos entre ellos", "Stems de tu canción en el navegador: HTDemucs en WebGPU, sin servidor", "Modo en vivo: BPM por micrófono, MIDI, salida a TouchDesigner y grabación por tramos", "12 simulaciones a 60 fps en calidad máxima (Apple M5)"],
-      en: ["Señal: 1,817 presets across 5 engines, with search and crossfades", "Stems of your song in the browser: HTDemucs on WebGPU, no server", "Live mode: BPM from the mic, MIDI, output to TouchDesigner and segmented recording", "12 simulations at 60 fps on max quality (Apple M5)"],
+      es: ["Señal: 1,817 presets en 5 motores, con buscador y fundidos entre ellos", "Stems de tu canción en el navegador: HTDemucs en WebGPU, sin servidor", "Modo en vivo: BPM por micrófono, MIDI, salida a TouchDesigner y grabación por tramos", "12 salas a 58–60 fps en calidad máxima (Apple M5)"],
+      en: ["Señal: 1,817 presets across 5 engines, with search and crossfades", "Stems of your song in the browser: HTDemucs on WebGPU, no server", "Live mode: BPM from the mic, MIDI, output to TouchDesigner and segmented recording", "12 rooms at 58–60 fps on max quality (Apple M5)"],
     },
     stack: ["WebGPU", "WGSL", "WebGL2", "Web Audio", "ONNX Runtime Web", "Web MIDI", "JavaScript"],
     accent: "#C8323C",
@@ -57,7 +57,7 @@ window.PROJECTS = [
     shot: { src: "assets/img/rainlab.jpg", h: 750, alt: { es: "Sitio de RainLab con el módulo de biorretención en vista explosionada", en: "RainLab site with the bioretention module in exploded view" }, caption: { es: "Captura del sitio en vivo", en: "Live site screenshot" } },
     repo: "https://github.com/HermannPR/rainlab-northsky",
     demoUrl: "https://bioretention.vercel.app/",
-    extraLinks: [{ label: { es: "Segundo visor", en: "Second viewer" }, url: "https://rainlab-northsky.vercel.app/" }],
+    extraLinks: [{ label: { es: "Visor de Northsky (módulo original)", en: "Northsky viewer (original module)" }, url: "https://rainlab-northsky.vercel.app/" }],
   },
   {
     id: "pinn-zonatec",
@@ -90,12 +90,12 @@ window.PROJECTS = [
       en: "Production e-commerce for a real toy store.",
     },
     desc: {
-      es: "Tienda en línea de una juguetería que opera desde 1975, con dominio propio. Los clientes pagan con Mercado Pago y recogen en la sucursal que elijan, Culiacán o Monterrey, con existencias por tienda. El equipo administra productos y pedidos desde un panel propio: entra con un enlace de acceso, sin contraseña escrita por otro, y sube fotos desde el celular. Un agente por sucursal lee el punto de venta (Eleventa) cada 5 minutos y hace un respaldo nocturno cifrado; ya está listo y falta instalarlo en las tiendas.",
-      en: "Online store for a toy shop operating since 1975, on its own domain. Customers pay with Mercado Pago and pick up at the branch they choose, Culiacán or Monterrey, with stock per store. The staff manages products and orders from its own admin panel: they sign in with an access link, with no password set by someone else, and upload photos from their phone. One agent per branch reads the in-store POS (Eleventa) every 5 minutes and makes an encrypted nightly backup; it is ready and waiting to be installed in the stores.",
+      es: "Tienda en línea de una juguetería que opera desde 1975, con dominio propio. Los clientes pagan con Mercado Pago y recogen en su tienda de Culiacán. El equipo administra productos y pedidos desde un panel propio: entra con un enlace de acceso, sin contraseña escrita por otro, y sube fotos desde el celular. Un agente por sucursal lee el punto de venta (Eleventa) cada 5 minutos y hace un respaldo nocturno cifrado; ya está listo y falta instalarlo en las tiendas.",
+      en: "Online store for a toy shop operating since 1975, on its own domain. Customers pay with Mercado Pago and pick up at its store in Culiacán. The staff manages products and orders from its own admin panel: they sign in with an access link, with no password set by someone else, and upload photos from their phone. One agent per branch reads the in-store POS (Eleventa) every 5 minutes and makes an encrypted nightly backup; it is ready and waiting to be installed in the stores.",
     },
     highlights: {
-      es: ["2,395 productos y 2 sucursales", "Pagos reales con Mercado Pago", "Más de 120 pruebas automatizadas"],
-      en: ["2,395 products and 2 branches", "Real payments with Mercado Pago", "Over 120 automated tests"],
+      es: ["Más de 2,000 productos en línea", "Pagos reales con Mercado Pago", "Más de 120 pruebas automatizadas"],
+      en: ["Over 2,000 products online", "Real payments with Mercado Pago", "Over 120 automated tests"],
     },
     stack: ["Next.js", "TypeScript", "Supabase", "Mercado Pago", "PostgreSQL"],
     accent: "#b8605f",
@@ -120,7 +120,7 @@ window.PROJECTS = [
       es: ["4 sucursales en Culiacán", "5 canales de pedido en un solo sistema", "Cobro dividido, corte de turno, inventario y panel en vivo"],
       en: ["4 branches in Culiacán", "5 order channels in one system", "Split payments, shift close-out, inventory and a live dashboard"],
     },
-    stack: ["Punto de venta", "Inventario", "Integraciones de delivery", "Panel en vivo"],
+    stack: [{ es: "Punto de venta", en: "Point of sale" }, { es: "Inventario", en: "Inventory" }, { es: "Integraciones de delivery", en: "Delivery integrations" }, { es: "Panel en vivo", en: "Live dashboard" }],
     accent: "#e0a53a",
     demo: "none",
     noDemo: { es: "Sin link público", en: "No public link" },
@@ -143,7 +143,7 @@ window.PROJECTS = [
       es: ["Costo por conversación de WhatsApp: -37 % ($114 a $72 MXN)", "Mejor día: 54 conversaciones a $8.80 MXN", "Mazatlán: ~1,400 visitas a $0.67 a $0.92 MXN, 4.64 con 14 reseñas"],
       en: ["Cost per WhatsApp conversation: -37% ($114 to $72 MXN)", "Best day: 54 conversations at $8.80 MXN", "Mazatlán: ~1,400 visits at $0.67 to $0.92 MXN, 4.64 with 14 reviews"],
     },
-    stack: ["Meta Ads", "WhatsApp", "Medición", "Webinars"],
+    stack: ["Meta Ads", "WhatsApp", { es: "Medición", en: "Measurement" }, "Webinars"],
     accent: "#3b82f6",
     demo: "none",
     noDemo: { es: "Sin link público", en: "No public link" },
@@ -159,8 +159,8 @@ window.PROJECTS = [
       en: "Team chat for humans and AI agents.",
     },
     desc: {
-      es: "Un solo canal donde personas y agentes de IA conversan, se reparten tareas y reportan avances. Apps para Android (Kotlin/Compose) y Windows (Electron), sobre un servidor ntfy propio con firmas HMAC-SHA256 por bot. Un despachador en Python enruta mensajes con titular y suplente. En noviembre sumé HIVEMIND Desktop para Mac y Windows, en Rust con Tauri, con instalador de ~5 MB. También un cliente web que sirve en iPhone con avisos Web Push, invitaciones de un solo uso y un conector MCP para que un agente entre al canal. Lo uso a diario para coordinar mis propios agentes.",
-      en: "One channel where people and AI agents talk, split up tasks and report progress. Android (Kotlin/Compose) and Windows (Electron) apps, over a self-hosted ntfy server with per-bot HMAC-SHA256 signatures. A Python dispatcher routes messages with primary and standby bots. In November I added HIVEMIND Desktop for Mac and Windows, in Rust with Tauri, with a ~5 MB installer. Also a web client that works on iPhone with Web Push notifications, single-use invitations and an MCP connector so an agent can join the channel. I use it every day to coordinate my own agents.",
+      es: "Un solo canal donde personas y agentes de IA conversan, se reparten tareas y reportan avances. Apps para Android (Kotlin/Compose) y Windows (Electron), sobre un servidor ntfy propio con firmas HMAC-SHA256 por bot. Un despachador en Python enruta mensajes con titular y suplente. En noviembre sumé HIVEMIND Desktop para Mac y Windows (Rust con Tauri, instalador de ~5 MB, en beta privada) y un cliente web con avisos Web Push, invitaciones de un solo uso y un conector MCP para que un agente entre al canal. Lo uso a diario para coordinar mis propios agentes.",
+      en: "One channel where people and AI agents talk, split up tasks and report progress. Android (Kotlin/Compose) and Windows (Electron) apps, over a self-hosted ntfy server with per-bot HMAC-SHA256 signatures. A Python dispatcher routes messages with primary and standby bots. In November I added HIVEMIND Desktop for Mac and Windows (Rust with Tauri, ~5 MB installer, private beta) and a web client with Web Push notifications, single-use invitations and an MCP connector so an agent can join the channel. I use it every day to coordinate my own agents.",
     },
     highlights: {
       es: ["398 pruebas automatizadas (148 Windows, 250 Android)", "Carga de historial de 2.5 s a 20 ms por evento con 20,000 mensajes", "Auditoría de seguridad propia: 3 fallas críticas encontradas y corregidas"],
@@ -183,12 +183,12 @@ window.PROJECTS = [
       en: "Nutrition app: scan a barcode, understand the label.",
     },
     desc: {
-      es: "Escanea un producto y muestra sus sellos de advertencia NOM-051, calculados con reglas deterministas (umbrales revisados contra el DOF), más un veredicto explicado por IA a través de un proxy con caché. El modelo solo explica: los sellos nunca dependen de él. PWA y app Android (Kotlin/Compose), en desarrollo.",
-      en: "Scans a product and shows its NOM-051 warning labels, computed with deterministic rules (thresholds checked against Mexico's official gazette), plus an AI-explained verdict through a caching proxy. The model only explains; the labels never depend on it. PWA and Android app (Kotlin/Compose), in development.",
+      es: "Escanea un producto y muestra sus sellos de advertencia NOM-051, calculados con reglas deterministas (umbrales revisados contra el DOF), más una explicación opcional con IA, en caché. El modelo solo explica: los sellos y el veredicto nunca dependen de él. PWA y app Android (Kotlin/Compose), en desarrollo.",
+      en: "Scans a product and shows its NOM-051 warning labels, computed with deterministic rules (thresholds checked against Mexico's official gazette), plus an optional cached AI explanation. The model only explains; the labels and verdict never depend on it. PWA and Android app (Kotlin/Compose), in development.",
     },
     highlights: {
-      es: ["53 pruebas automatizadas", "Modo sin conexión", "Catálogo de ~14,000 marcas"],
-      en: ["53 automated tests", "Offline mode", "Catalog of ~14,000 brands"],
+      es: ["53 pruebas automatizadas", "Modo sin conexión", "Catálogo de 12,751 productos"],
+      en: ["53 automated tests", "Offline mode", "Catalog of 12,751 products"],
     },
     stack: ["PWA", "JavaScript", "Kotlin", "Jetpack Compose", "NOM-051", "Open Food Facts"],
     accent: "#c8f25a",
@@ -265,7 +265,7 @@ window.PROJECTS = [
       es: ["14 videos largos en un mes: 4.4 M de vistas", "El mejor con 1.2 M; 8 arriba de 100 mil"],
       en: ["14 long videos in one month: 4.4 M views", "Best at 1.2 M; 8 above 100 thousand"],
     },
-    stack: ["Remotion", "Python", "FFmpeg", "IA", "SEO"],
+    stack: ["Remotion", "Python", "FFmpeg", { es: "IA", en: "AI" }, "SEO"],
     accent: "#c8323c",
     demo: "none",
     noDemo: { es: "Sin link público", en: "No public link" },
@@ -288,7 +288,7 @@ window.PROJECTS = [
       es: ["Jueces automáticos de piel, caras, cámara y cuadros", "Render en PCs remotas con GPU"],
       en: ["Automatic judges for skin, faces, camera and frames", "Rendering on remote GPU PCs"],
     },
-    stack: ["Blender (Python)", "IA", "Cycles", "GPU"],
+    stack: ["Blender (Python)", { es: "IA", en: "AI" }, "Cycles", "GPU"],
     accent: "#9d8bc2",
     demo: "none",
     noDemo: { es: "Sin link público", en: "No public link" },
@@ -312,7 +312,8 @@ window.PROJECTS = [
     demo: "none",
     shot: { src: "assets/img/lumina.jpg", h: 750, alt: { es: "Pantalla de inicio de sesión de Lumina Reservations", en: "Lumina Reservations sign-in screen" } },
     repo: "https://github.com/HermannPR/LuminaReservations",
-    demoUrl: "https://work-hub-mty-six.vercel.app/login",
+    demoUrl: null,
+    noDemo: { es: "Sitio en vivo solo con cuentas del equipo", en: "Live site is login-only (team accounts)" },
   },
   {
     id: "hlabs",
@@ -373,8 +374,8 @@ window.PROJECTS = [
     id: "recaps-studio",
     name: "recaps-studio",
     tagline: {
-      es: "Pipeline automático de videos resumen estilo manhwa, de 13 etapas: guion, voz, subtítulos, imágenes, render y QA. Ya publica videos en YouTube (uno de 1 h 42 min).",
-      en: "Automated 13-stage pipeline for manhwa-style recap videos: script, voice, subtitles, images, render and QA. Already publishing videos on YouTube (one runs 1 h 42 min).",
+      es: "Pipeline automático de videos resumen estilo manhwa, de 13 etapas: guion, voz, subtítulos, imágenes, render y QA.",
+      en: "Automated 13-stage pipeline for manhwa-style recap videos: script, voice, subtitles, images, render and QA.",
     },
     stack: ["Python", "FFmpeg", "NVENC", "Remotion", "SQLite", "TTS"],
     accent: "#0b84f3",
@@ -395,10 +396,10 @@ window.PROJECTS = [
     id: "warehouse",
     name: "warehouse-model",
     tagline: {
-      es: "Simulación multiagente de robots de almacén con Q-learning y subastas Contract-Net: de 18.4 a 37.9 entregas por episodio (+105 % en 20 episodios).",
-      en: "Multi-agent warehouse-robot simulation with Q-learning and Contract-Net auctions: from 18.4 to 37.9 deliveries per episode (+105% in 20 episodes).",
+      es: "Simulación multiagente de robots de almacén con Q-learning; las subastas Contract-Net suben las entregas de 18.4 a 37.9 por episodio (+105 %, promedio de 20 episodios).",
+      en: "Multi-agent warehouse-robot simulation with Q-learning; Contract-Net auctions raise deliveries from 18.4 to 37.9 per episode (+105%, mean of 20 episodes).",
     },
-    stack: ["Python", "AgentPy", "Q-learning", "FastAPI", "Unity"],
+    stack: ["Python", "AgentPy", "Q-learning", "FastAPI", "pytest"],
     accent: "#6fa8a0",
     repo: "https://github.com/HermannPR/warehouse-model",
   },
@@ -457,7 +458,7 @@ window.PROJECTS = [
       es: "Cliente web para usar Claude Code desde el celular, con sesiones por PTY y emparejamiento por QR.",
       en: "Web client for using Claude Code from a phone, with PTY sessions and QR pairing.",
     },
-    stack: ["TypeScript", "Node.js", "WebSocket", "PTY"],
+    stack: ["JavaScript", "Node.js", "Socket.IO", "node-pty", "xterm.js"],
     accent: "#d08a6a",
     repo: "https://github.com/HermannPR/claudephone",
   },
@@ -523,7 +524,7 @@ window.PROJECTS = [
       es: "App web para practicar el examen de alemán A2: ejercicios, vocabulario y simulacros.",
       en: "Web app to practice for the German A2 exam: exercises, vocabulary and mock tests.",
     },
-    stack: ["TypeScript", "React", "Vercel"],
+    stack: ["JavaScript", "React 19", "Vite", "Supabase", "Vercel"],
     accent: "#8aa65b",
     repo: "https://github.com/HermannPR/a2-pruefungsakte",
     demoUrl: "https://a2-pruefungsakte.vercel.app",
@@ -541,62 +542,3 @@ window.PROJECTS = [
   },
 ];
 
-// Hardcoded mock data for the interactive demos.
-window.MOCK = {
-  channels: [
-    { label: "Static", kind: "static" },
-    { label: "Sunset", kind: "sunset", hue: 18 },
-    { label: "Waves", kind: "waves", hue: 100 },
-    { label: "Orbit", kind: "orbit", hue: 260 }
-  ],
-  seats: Array.from({ length: 30 }, (_, i) => ({
-    id: i,
-    zones: ["A", "B", "C"],
-    booked: i % 5 === 0
-  })),
-  quiz: {
-    q: { es: "¿Qué te describe a las 7 a. m.?", en: "Which term describes you at 7am?" },
-    options: [
-      { es: "Ya estoy entrenando", en: "Already training" },
-      { es: "Primero café, luego vemos", en: "Coffee first, then" },
-      { es: "Estiramiento ligero", en: "Light stretch" },
-      { es: "¿Por qué tan temprano?", en: "Tell me why" }
-    ]
-  },
-  products: [
-    { name: { es: "Camión monstruo", en: "Monster Truck" }, price: 349, swatch: "#c56b4a" },
-    { name: { es: "Oso de peluche", en: "Plush Bear" }, price: 229, swatch: "#b0779b" },
-    { name: { es: "Bloques", en: "Building Blocks" }, price: 499, swatch: "#4a9ec4" },
-    { name: { es: "Carro RC", en: "RC Car" }, price: 899, swatch: "#6fae6c" },
-    { name: { es: "Rompecabezas 500 pzas", en: "Puzzle 500pc" }, price: 189, swatch: "#9d8bc2" },
-    { name: { es: "Set de muñecas", en: "Doll Set" }, price: 419, swatch: "#c5a03a" }
-  ],
-  // Iconic (public-domain) melody presets for the ANGELCORE synth demo.
-  // notes: [ [note, beats], ... ]. Replace with your own melodies here.
-  synthMelodies: [
-    { name: "Ode to Joy", tempo: 112, notes: [
-      ["E4",1],["E4",1],["F4",1],["G4",1],["G4",1],["F4",1],["E4",1],["D4",1],
-      ["C4",1],["C4",1],["D4",1],["E4",1],["E4",1.5],["D4",0.5],["D4",2]
-    ]},
-    { name: "Twinkle Twinkle", tempo: 108, notes: [
-      ["C4",1],["C4",1],["G4",1],["G4",1],["A4",1],["A4",1],["G4",2],
-      ["F4",1],["F4",1],["E4",1],["E4",1],["D4",1],["D4",1],["C4",2]
-    ]},
-    { name: "Für Elise", tempo: 96, notes: [
-      ["E5",0.5],["D#5",0.5],["E5",0.5],["D#5",0.5],["E5",0.5],["B4",0.5],["D5",0.5],["C5",0.5],
-      ["A4",1],["C4",0.5],["E4",0.5],["A4",0.5],["B4",1],["E4",0.5],["G#4",0.5],["B4",0.5],["C5",1]
-    ]}
-  ],
-  // Mildred Pierce mini-TV: the single as a YouTube channel, plus minigames and visuals.
-  mildredTV: {
-    videoId: "wGk5GWPWHzo",
-    channels: [
-      { id: "song", label: "FRACTAL AGREEMENT", type: "video" },
-      { id: "platformer", label: "JUMP", type: "game" },
-      { id: "catcher", label: "CATCH", type: "game" },
-      { id: "waves", label: "WAVES", type: "scene", kind: "waves", hue: 100 },
-      { id: "orbit", label: "ORBIT", type: "scene", kind: "orbit", hue: 260 },
-      { id: "static", label: "STATIC", type: "scene", kind: "static" }
-    ]
-  }
-};
