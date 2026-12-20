@@ -90,12 +90,12 @@ window.PROJECTS = [
       en: "Production e-commerce for a real toy store.",
     },
     desc: {
-      es: "Tienda en línea de una juguetería que opera desde 1975, con dominio propio. Los clientes pagan con Mercado Pago y recogen en su tienda de Culiacán. El equipo administra productos y pedidos desde un panel propio: entra con un enlace de acceso, sin contraseña escrita por otro, y sube fotos desde el celular. Un agente por sucursal lee el punto de venta (Eleventa) cada 5 minutos y hace un respaldo nocturno cifrado; ya está listo y falta instalarlo en las tiendas.",
-      en: "Online store for a toy shop operating since 1975, on its own domain. Customers pay with Mercado Pago and pick up at its store in Culiacán. The staff manages products and orders from its own admin panel: they sign in with an access link, with no password set by someone else, and upload photos from their phone. One agent per branch reads the in-store POS (Eleventa) every 5 minutes and makes an encrypted nightly backup; it is ready and waiting to be installed in the stores.",
+      es: "Tienda en línea de una juguetería que opera desde 1975, con dominio propio. Los clientes pagan con Mercado Pago y recogen en la sucursal que elijan, Culiacán o Monterrey, con existencias por tienda. El equipo administra productos y pedidos desde un panel propio: entra con un enlace de acceso, sin contraseña escrita por otro, y sube fotos desde el celular. Un agente por sucursal lee el punto de venta (Eleventa) cada 5 minutos y hace un respaldo nocturno cifrado; ya está listo y falta instalarlo en las tiendas.",
+      en: "Online store for a toy shop operating since 1975, on its own domain. Customers pay with Mercado Pago and pick up at the branch they choose, Culiacán or Monterrey, with stock per store. The staff manages products and orders from its own admin panel: they sign in with an access link, with no password set by someone else, and upload photos from their phone. One agent per branch reads the in-store POS (Eleventa) every 5 minutes and makes an encrypted nightly backup; it is ready and waiting to be installed in the stores.",
     },
     highlights: {
-      es: ["Más de 2,000 productos en línea", "Pagos reales con Mercado Pago", "Más de 120 pruebas automatizadas"],
-      en: ["Over 2,000 products online", "Real payments with Mercado Pago", "Over 120 automated tests"],
+      es: ["2,395 productos y 2 sucursales", "Pagos reales con Mercado Pago", "Más de 120 pruebas automatizadas"],
+      en: ["2,395 products and 2 branches", "Real payments with Mercado Pago", "Over 120 automated tests"],
     },
     stack: ["Next.js", "TypeScript", "Supabase", "Mercado Pago", "PostgreSQL"],
     accent: "#b8605f",
